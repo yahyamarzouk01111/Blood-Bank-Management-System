@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\Donor">
+      <UniqueIdentifier>{58c8ff3e-7cde-42f6-a4d4-52a7aebf8958}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Lib">
+      <UniqueIdentifier>{1c9f214a-a1a4-4e38-b6d5-c7708173fc2d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Recipient">
+      <UniqueIdentifier>{977877f5-9c3c-4325-a822-513c48299047}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Blood">
+      <UniqueIdentifier>{29344c90-1187-4b16-ba3d-e3a7093962f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\Admin">
+      <UniqueIdentifier>{f4808694-05d5-41c3-b7c9-b8e2dee5df61}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Blood Bank Management System.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Global.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDonor.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDonorLoginScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDonationRequestScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteDonorScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRegisterDonorScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDonorMainScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateDonorScreen.h">
+      <Filter>Header Files\Donor</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDate.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsString.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRecipient.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRegisterRecipientScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRecipientLoginScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUpdateRecipientScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRecipientMainScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteRecipientScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsSearchBloodScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDisplayBloodStockScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsRequestBloodScreen.h">
+      <Filter>Header Files\Recipient</Filter>
+    </ClInclude>
+    <ClInclude Include="clsBloodBag.h">
+      <Filter>Header Files\Blood</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAdminValidateDonationsScreen.h">
+      <Filter>Header Files\Admin</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAdminManageBloodRequestsScreen.h">
+      <Filter>Header Files\Admin</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAdminManageStockScreen.h">
+      <Filter>Header Files\Admin</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAdminManageUsersScreen.h">
+      <Filter>Header Files\Admin</Filter>
+    </ClInclude>
+    <ClInclude Include="clsAdminMainScreen.h">
+      <Filter>Header Files\Admin</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
